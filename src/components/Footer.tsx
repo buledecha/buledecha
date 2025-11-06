@@ -1,4 +1,5 @@
 import { Facebook, Instagram, Youtube } from "lucide-react";
+import logo from "@/assets/logo.webp";
 
 const Footer = () => {
   const footerLinks = {
@@ -28,7 +29,10 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Brand */}
           <div>
-            <h3 className="text-2xl font-bold text-primary mb-4">tealchá</h3>
+            <div className="flex items-center gap-3 mb-4">
+              <img src={logo} alt="Bule de Chá" className="h-12 w-12" />
+              <h3 className="text-xl font-bold text-primary">Bule de Chá</h3>
+            </div>
             <p className="text-sm text-muted-foreground mb-4">
               Os melhores chás e acessórios para momentos especiais.
             </p>
@@ -106,7 +110,7 @@ const Footer = () => {
 
         <div className="border-t border-border mt-12 pt-8 text-center">
           <p className="text-sm text-muted-foreground">
-            © 2024 tealchá. Todos os direitos reservados.
+            © 2024 Bule de Chá. Todos os direitos reservados.
           </p>
         </div>
       </div>

@@ -6,6 +6,7 @@ import {
   SheetContent,
   SheetTrigger,
 } from "@/components/ui/sheet";
+import logo from "@/assets/logo.webp";
 
 const Header = () => {
   const navItems = [
@@ -45,8 +46,9 @@ const Header = () => {
 
           {/* Logo */}
           <div className="flex-1 lg:flex-none">
-            <a href="/" className="flex items-center">
-              <h1 className="text-2xl font-bold text-primary">tealchá</h1>
+            <a href="/" className="flex items-center gap-3">
+              <img src={logo} alt="Bule de Chá" className="h-12 w-12" />
+              <h1 className="text-xl font-bold text-primary hidden sm:block">Bule de Chá</h1>
             </a>
           </div>
 
